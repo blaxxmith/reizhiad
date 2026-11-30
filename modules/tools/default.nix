@@ -8,7 +8,6 @@
   in {
     options.forgeOS.tools = {
       enable = lib.mkEnableOption "Tools and Utilities module";
-      enableExtendedToolset = lib.mkEnableOption "extended set of tools and utilities. Otherswise, only a minimal set of tools will be enabled.";
     };
 
     config = lib.mkMerge [
@@ -17,11 +16,6 @@
 
         forgeOS.tools = {
           git.enable = true;
-        };
-      })
-
-      (lib.mkIf (cfg.enable && cfg.enableExtendedToolset) {
-        forgeOS.tools = {
           ssh.enable = lib.mkDefault true;
         };
       })

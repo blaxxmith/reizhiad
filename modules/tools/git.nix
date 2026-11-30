@@ -23,7 +23,7 @@ _: {
     };
 
     config = lib.mkIf cfg.enable {
-      environment.systemPackages = with pkgs; [git delta];
+      environment.systemPackages = with pkgs; [git difftastic];
 
       home-manager.users = lib.mapAttrs' (_: profile:
         lib.nameValuePair profile.user {
@@ -41,12 +41,16 @@ _: {
             })
 
             {
-              delta = {
+              difftastic = {
                 enable = true;
-                enableGitIntegration = true;
+                git = {
+                  enable = true;
+                  mode = "both";
+                };
                 options = {
-                  line-numbers = true;
-                  side-by-side = true;
+                  color = "always";
+                  tab-width = "4";
+                  display = "side-by-side-show-both";
                 };
               };
 
