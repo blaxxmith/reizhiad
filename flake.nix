@@ -2,10 +2,13 @@
   description = "`/forgeOS`: Infrastructure as Nix";
 
   nixConfig = {
-    extra-substituters = ["https://noctalia.cachix.org" "https://niri.cachix.org"];
+    extra-substituters = [
+      "https://noctalia.cachix.org"
+      "https://niri-epireyn.cachix.org"
+    ];
     extra-trusted-public-keys = [
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
-      "niri.cachix.org-1:Wv0OmO7PsuocRKzfDoJ3mulSl7Z6oezYhGhR+3W2964="
+      "niri-epireyn.cachix.org-1:tlVyFN7CtsDT+ZcLPS+ekFWeT1X6X4OqvWqbBMyIzFA="
     ];
   };
 
@@ -13,6 +16,9 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
     hardware.url = "github:nixos/nixos-hardware";
     import-tree.url = "github:vic/import-tree";
+    # No follows for caching purposes
+    noctalia.url = "github:noctalia-dev/noctalia-shell";
+    niri.url = "github:epireyn/niri-flake";
 
     parts = {
       url = "github:hercules-ci/flake-parts";
@@ -50,22 +56,6 @@
       inputs = {
         nixpkgs.follows = "nixpkgs";
         home-manager.follows = "hm";
-      };
-    };
-
-    noctalia = {
-      url = "github:noctalia-dev/noctalia-shell";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    niri = {
-      url = "github:epireyn/niri-flake";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        nixpkgs-stable.follows = "nixpkgs";
-        niri-stable.follows = "";
-        xwayland-satellite-stable.follows = "";
-        xwayland-satellite-unstable.follows = "";
       };
     };
 
