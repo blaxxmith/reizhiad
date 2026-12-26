@@ -8,7 +8,7 @@ _: {
         cmake.enable = true;
         markdown_oxide.enable = true;
         nixd.enable = true;
-        terraformls.enable = true;
+        tofu_ls.enable = true;
         tinymist.enable = true;
 
         rust_analyzer = {
