@@ -14,9 +14,9 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    hardware.url = "github:nixos/nixos-hardware";
     import-tree.url = "github:vic/import-tree";
     # No follows for caching purposes
+    hardware.url = "github:nixos/nixos-hardware";
     noctalia.url = "github:noctalia-dev/noctalia-shell";
     niri.url = "github:epireyn/niri-flake";
 

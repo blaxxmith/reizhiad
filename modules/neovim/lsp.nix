@@ -5,7 +5,6 @@ _: {
       servers = {
         bashls.enable = true;
         clangd.enable = true;
-        cmake.enable = true;
         markdown_oxide.enable = true;
         nixd.enable = true;
         tofu_ls.enable = true;
