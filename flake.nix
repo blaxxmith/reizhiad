@@ -5,10 +5,12 @@
     extra-substituters = [
       "https://noctalia.cachix.org"
       "https://niri-epireyn.cachix.org"
+      "https://vicinae.cachix.org"
     ];
     extra-trusted-public-keys = [
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
       "niri-epireyn.cachix.org-1:tlVyFN7CtsDT+ZcLPS+ekFWeT1X6X4OqvWqbBMyIzFA="
+      "vicinae.cachix.org-1:1kDrfienkGHPYbkpNj1mWTr7Fm1+zcenzgTizIcI3oc="
     ];
   };
 
@@ -19,6 +21,7 @@
     hardware.url = "github:nixos/nixos-hardware";
     noctalia.url = "github:noctalia-dev/noctalia-shell";
     niri.url = "github:epireyn/niri-flake";
+    vicinae.url = "github:vicinaehq/vicinae";
 
     parts = {
       url = "github:hercules-ci/flake-parts";

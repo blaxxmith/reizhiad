@@ -10,7 +10,8 @@ _: {
             hotkey-overlay.title = "Launch Terminal";
           };
           "Alt+Space" = {
-            action.spawn = noctalia ++ ["panel-toggle" "launcher"];
+            #  action.spawn = noctalia ++ ["panel-toggle" "launcher"];
+            action.spawn = ["vicinae" "toggle"];
             hotkey-overlay.title = "Toggle App Launcher";
           };
           "Mod+Escape" = {
@@ -79,7 +80,8 @@ _: {
           "Mod+Shift+9".action.move-column-to-workspace = "09/PUB";
           "Mod+Shift+0".action.move-column-to-workspace = "10/SYS";
 
-          "Alt+Ctrl+V".action.spawn = noctalia ++ ["panel-toggle" "clipboard"];
+          # "Alt+Ctrl+V".action.spawn = noctalia ++ ["panel-toggle" "clipboard"];
+          "Alt+Ctrl+V".action.spawn = ["vicinae" "vicinae://launch/clipboard/history"];
           "Mod+Shift+E" = {
             action.spawn = noctalia ++ ["panel-toggle" "session"];
             hotkey-overlay.title = "Launch Power Menu";
