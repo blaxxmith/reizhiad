@@ -31,8 +31,6 @@
               prefer-no-csd = true;
               hotkey-overlay.skip-at-startup = true;
 
-              spawn-at-startup = [{argv = ["noctalia-shell"];}];
-
               layout = {
                 gaps = 3;
                 struts.top = -3;

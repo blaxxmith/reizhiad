@@ -90,7 +90,7 @@ _: {
           # Notifications TODO: Move to ../notifications.nix file
           "XF86NotificationCenter".action.spawn = noctalia ++ ["panel-toggle" "control-center" "notifications"]; # E14
           "XF86LinkPhone".action.spawn = noctalia ++ ["panel-toggle" "control-center" "notifications"]; # T14
-          "XF86Favorites".action.spawn = noctalia ++ ["notifications-dnd-toggle"];
+          "XF86Favorites".action.spawn = noctalia ++ ["notification-dnd-toggle"];
           "Mod+XF86Favorites".action.spawn = noctalia ++ ["notification-clear-history"];
 
           # Screenshots
