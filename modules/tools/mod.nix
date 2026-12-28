@@ -40,11 +40,12 @@ _: {
           # ssh.enable = lib.mkDefault true;
           bat.enable = true;
           direnv.enable = true;
+          fastfetch.enable = true;
           fd.enable = true;
+          gpg.enable = true;
           ripgrep.enable = true;
           skim.enable = true;
-          fastfetch.enable = true;
-          gpg.enable = true;
+          tealdeer.enable = true;
         };
 
         # MOVE TO A DEDICATED FILE

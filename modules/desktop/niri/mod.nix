@@ -1,4 +1,8 @@
-{inputs, ...}: {
+{
+  inputs,
+  self,
+  ...
+}: {
   flake.nixosModules.desktop = {
     config,
     lib,
@@ -18,11 +22,13 @@
         enable = true;
         package = pkgs.niri-unstable;
         # TODO: Use Yazi instead
+        # https://github.com/hunkyburrito/xdg-desktop-portal-termfilechooser
         useNautilus = true;
       };
 
       home-manager.sharedModules = [
         inputs.niri.homeModules.niri
+        self.homeModules.vicinae
         {
           programs.niri = {
             enable = true;

@@ -14,7 +14,7 @@ _: {
         dk = "docker";
         dkc = "docker compose";
         k = "kubectl";
-        tf = "terraform";
+        tf = "tofu";
         ai = "ansible-inventory";
         ap = "ansible-playbook";
         nb = "netbird";
