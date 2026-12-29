@@ -34,7 +34,7 @@ _: {
         };
         themes = {
           alacritty = {
-            background = "#181818";
+            background = "#000000";
             foreground = "#d8d8d8";
             background-opacity = 0.91;
             palette = [
