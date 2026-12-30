@@ -6,11 +6,15 @@
       "https://noctalia.cachix.org"
       "https://niri-epireyn.cachix.org"
       "https://vicinae.cachix.org"
+      "https://lanzaboote.cachix.org"
+      "https://nix-community.cachix.org"
     ];
     extra-trusted-public-keys = [
       "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
       "niri-epireyn.cachix.org-1:tlVyFN7CtsDT+ZcLPS+ekFWeT1X6X4OqvWqbBMyIzFA="
       "vicinae.cachix.org-1:1kDrfienkGHPYbkpNj1mWTr7Fm1+zcenzgTizIcI3oc="
+      "lanzaboote.cachix.org-1:Nt9//zGmqkg1k5iu+B3bkj3OmHKjSw9pvf3faffLLNk="
+      "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
     ];
   };
 
@@ -22,6 +26,8 @@
     noctalia.url = "github:noctalia-dev/noctalia-shell";
     niri.url = "github:epireyn/niri-flake";
     vicinae.url = "github:vicinaehq/vicinae";
+    lzbt.url = "github:nix-community/lanzaboote";
+    nixvim.url = "github:nix-community/nixvim";
 
     parts = {
       url = "github:hercules-ci/flake-parts";
@@ -36,22 +42,6 @@
     hm = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    lzbt = {
-      url = "github:nix-community/lanzaboote";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        pre-commit.follows = "";
-      };
-    };
-
-    nixvim = {
-      url = "github:nix-community/nixvim";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        flake-parts.follows = "parts";
-      };
     };
 
     zen-browser = {
